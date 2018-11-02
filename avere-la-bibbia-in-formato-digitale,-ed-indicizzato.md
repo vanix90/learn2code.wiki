@@ -1,2 +1,0 @@
-* dobbiamo estrarre ed essere in grado di identificare un singolo versetto perché è super comodo per mille cose. In primis per mostrare un indice o sommario dei versetti commentati. In secundis perché ci serve notevole flessibilità quando li dovremo mostrare. 
-In poche parole ci serve sapere dove inizia e finisce un blocco "logico" cosicchè lo possiamo spezzare

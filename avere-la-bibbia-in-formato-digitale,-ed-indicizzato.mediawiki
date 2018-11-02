@@ -1,0 +1,22 @@
+* dobbiamo estrarre ed essere in grado di identificare un singolo versetto perché è super comodo per mille cose. In primis per mostrare un indice o sommario dei versetti commentati. In secundis perché ci serve notevole flessibilità quando li dovremo mostrare. 
+In poche parole ci serve sapere dove inizia e finisce un blocco "logico" cosicchè lo possiamo spezzare
+
+=come fare= 
+* siamo partiti da wol.jw.org 
+* la bibbia presenta una struttura molto complessa 
+* abbiamo scaricato in epub,perchè è un sito web (di vecchio stampo, quindi NO JS!!!) imboscato dentro un file zip, quindi molto semplice nella sua logica. 
+
+==qual è la logica ? questo== 
+
+{|
+|-
+!Indirizzo!! Contenuto !! Logica
+|-
+|1001061105.xhtml || genesi 1 || -
+|-
+|1001061105-split2.xhtml || genesi 2 || split 2
+|-
+|1001061106.xhtml || esodo 1 || sommo 1
+
+|}
+ 
