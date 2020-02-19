@@ -1,4 +1,4 @@
-update `elena`
-set internalName = landMark,
-internalName = ''
-where internalName != ''  
+`update elena`
+`set internalName = landMark,`
+`internalName = ''`
+`where internalName != ''  `
