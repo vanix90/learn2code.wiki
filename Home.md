@@ -5,4 +5,4 @@ Welcome to the learn2code wiki!
 
 [[ come usare una wiki ]]
 
-[Impariamo il linguaggio sql]]
+[[Impariamo il linguaggio sql]]
